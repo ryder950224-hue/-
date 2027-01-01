@@ -22,7 +22,7 @@ jobs:
       run: pip install pyinstaller numpy pandas openpyxl
 
     - name: Build EXE
-      run: pyinstaller --onefile 工數作業.py
+      run: pyinstaller --onefile blasius.py
 
     - name: Upload EXE Artifact
       uses: actions/upload-artifact@v4
